@@ -199,7 +199,7 @@ A capstone project demonstrating how real blockchain teams develop, test, and de
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/solidity-mastery
+git clone https://github.com/sidified/solidity-foundry-mastery
 cd solidity-mastery
 
 # Navigate to any project
@@ -225,7 +225,7 @@ forge test
 
 # Project with foundry-devops (7)
 cd 07-simple-dao
-forge install cyfrin/foundry-devops --no-commit
+forge install cyfrin/foundry-devops
 forge test
 ```
 
@@ -282,9 +282,9 @@ I'm actively seeking opportunities to contribute to Web3 projects and collaborat
 
 **Let's connect!**
 
-- 💼 **LinkedIn:** https://www.linkedin.com/in/siddharth-choudhary-797391215/
-- 🐦 **Twitter:** https://x.com/Sid_Hary_
-- 📧 **Email:** [choudharysiddharth484@gmail.com]
+- 💼 **LinkedIn:** [`Siddharth Choudhary`](https://www.linkedin.com/in/siddharth-choudhary-797391215/)
+- 🐦 **Twitter:** [`Sid_Hary_`](https://x.com/Sid_Hary_)
+- 📧 **Email:** [`My Email`](choudharysiddharth484@gmail.com)
 
 ## 📄 License
 
