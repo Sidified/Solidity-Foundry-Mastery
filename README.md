@@ -2,7 +2,7 @@
 
 > **From "Hello World" to Full-Stack DeFi** - A structured, test-driven approach to mastering smart contract development
 
-This repository chronicles my journey through modern blockchain development, built project by project with increasing complexity. Each contract is 100% test-covered, following professional security patterns and gas optimization techniques used in production systems.
+This repository chronicles my journey through modern blockchain development, built project by project with increasing complexity. Each contract is test-covered, following professional security patterns and gas optimization techniques used in production systems.
 
 ## 🎯 Philosophy: Learning by Building
 
