@@ -1,0 +1,30 @@
+# Foundry
+cache/
+out/
+broadcast/
+
+# Dependencies
+lib/
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+lcov.info
