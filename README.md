@@ -284,7 +284,7 @@ I'm actively seeking opportunities to contribute to Web3 projects and collaborat
 
 - 💼 **LinkedIn:** [Siddharth Choudhary](https://www.linkedin.com/in/siddharth-choudhary-797391215/)
 - 🐦 **Twitter:** [Sid_Hary_](https://x.com/Sid_Hary_)
-- 📧 **Email:** [My Email](choudharysiddharth484@gmail.com)
+- 📧 **Email:** sidforwork46@gmail.com
 
 ## 📄 License
 
